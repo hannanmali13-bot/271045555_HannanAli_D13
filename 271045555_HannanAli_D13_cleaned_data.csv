@@ -1,0 +1,291 @@
+Record_ID,Recorded_Date,Group,Practice_Hours,Lab_Score_Pct,Prior_Courses_Count,Site_Code,Initial_Estimate,Revised_Estimate,Location_District,Age_Years,Age_Group,Gender,Education_Level,Learning_Mode,Device_Access,Practice_Exercises_Count,Debugging_Min,Weekly_Work_Hours,Month,Site_Name,Planned_Share
+D13-0193,2025-01-01,Online,18.0,94.0,0.0,S,93,82,Haripur,22,21–24,Man,Bachelor degree,Instructor-led,Shared,37,56,14,2025-01,South office,0.3
+D13-0092,2025-01-02,Online,16.0,77.0,7.0,S,66,85,Kasur,37,30–40,Man,Bachelor degree,Peer-led,Shared,53,28,13,2025-01,South office,0.3
+D13-0230,2025-01-02,Campus,6.0,34.0,5.0,S,30,38,Multan,22,21–24,Man,Diploma,Self-paced,Personal,34,89,32,2025-01,South office,0.3
+D13-0269,2025-01-05,Hybrid,17.0,69.0,2.0,N,70,55,Haripur,21,21–24,Woman,Higher secondary,Instructor-led,Shared,33,72,31,2025-01,North office,0.3
+D13-0052,2025-01-06,Hybrid,7.0,68.0,7.0,N,72,72,Multan,38,30–40,Woman,Diploma,Instructor-led,Shared,48,55,26,2025-01,North office,0.3
+D13-0290,2025-01-06,Hybrid,7.0,45.0,7.0,S,44,51,Haripur,29,25–29,Man,Higher secondary,Self-paced,Personal,11,17,15,2025-01,South office,0.3
+D13-0162,2025-01-06,Hybrid,13.0,83.0,4.0,C,87,79,Kasur,36,30–40,Man,Diploma,Self-paced,Personal,50,21,22,2025-01,Central office,0.4
+D13-0279,2025-01-08,Campus,7.0,55.0,7.0,N,55,53,Kasur,19,18–20,Man,Higher secondary,Instructor-led,Personal,30,55,6,2025-01,North office,0.3
+D13-0144,2025-01-09,Online,14.0,48.0,5.0,C,42,55,Haripur,27,25–29,Man,Higher secondary,Instructor-led,Shared,40,57,18,2025-01,Central office,0.4
+D13-0244,2025-01-10,Hybrid,19.0,81.0,5.0,S,89,80,Kasur,37,30–40,Man,Postgraduate,Peer-led,Shared,62,60,11,2025-01,South office,0.3
+D13-0199,2025-01-14,Online,15.0,70.0,5.0,N,77,66,Haripur,23,21–24,Woman,Higher secondary,Self-paced,Personal,27,41,26,2025-01,North office,0.3
+D13-0217,2025-01-16,Online,8.0,52.0,3.0,N,56,52,Kasur,20,18–20,Man,Diploma,Peer-led,Shared,30,90,2,2025-01,North office,0.3
+D13-0243,2025-01-16,Hybrid,16.0,70.0,6.0,C,71,65,Haripur,30,30–40,Man,Diploma,Instructor-led,Shared,53,67,24,2025-01,Central office,0.4
+D13-0005,2025-01-18,Online,15.0,66.0,7.0,N,81,60,Multan,21,21–24,Woman,Higher secondary,Peer-led,Personal,49,13,18,2025-01,North office,0.3
+D13-0251,2025-01-19,Online,13.0,42.0,6.0,N,51,34,Sialkot,27,25–29,Woman,Higher secondary,Instructor-led,Shared,36,32,3,2025-01,North office,0.3
+D13-0274,2025-01-20,Online,14.0,71.0,6.0,N,74,65,Haripur,23,21–24,Woman,Higher secondary,Peer-led,Personal,48,45,13,2025-01,North office,0.3
+D13-0054,2025-01-21,Campus,15.0,71.0,1.0,N,55,82,Multan,20,18–20,Woman,Diploma,Peer-led,Personal,58,50,11,2025-01,North office,0.3
+D13-0037,2025-01-21,Hybrid,7.0,63.0,0.0,C,65,63,Kasur,28,25–29,Man,Postgraduate,Instructor-led,Shared,53,70,11,2025-01,Central office,0.4
+D13-0235,2025-01-23,Online,4.0,38.0,4.0,S,37,47,Haripur,19,18–20,Man,Diploma,Instructor-led,Shared,47,29,23,2025-01,South office,0.3
+D13-0064,2025-01-24,Online,9.0,50.0,2.0,C,44,60,Multan,27,25–29,Man,Postgraduate,Instructor-led,Shared,53,65,17,2025-01,Central office,0.4
+D13-0205,2025-01-26,Online,10.0,67.0,5.0,S,67,67,Multan,27,25–29,Woman,Postgraduate,Instructor-led,Personal,42,53,18,2025-01,South office,0.3
+D13-0284,2025-01-27,Hybrid,7.0,60.0,2.0,S,56,54,Sialkot,29,25–29,Man,Postgraduate,Self-paced,Personal,46,51,32,2025-01,South office,0.3
+D13-0001,2025-01-31,Online,10.0,55.0,6.0,N,45,46,Multan,33,30–40,Man,Postgraduate,Self-paced,Personal,60,61,28,2025-01,North office,0.3
+D13-0219,2025-02-01,Campus,7.0,42.0,3.0,S,30,31,Multan,20,18–20,Woman,Diploma,Peer-led,Shared,39,57,19,2025-02,South office,0.3
+D13-0019,2025-02-02,Campus,7.0,10.0,2.0,N,30,11,Sialkot,30,30–40,Woman,Diploma,Instructor-led,Personal,36,38,20,2025-02,North office,0.3
+D13-0203,2025-02-05,Campus,2.0,18.0,4.0,C,13,17,Multan,24,21–24,Man,Bachelor degree,Instructor-led,Shared,31,89,10,2025-02,Central office,0.4
+D13-0286,2025-02-06,Hybrid,6.0,39.0,3.0,C,33,50,Haripur,20,18–20,Man,Diploma,Self-paced,Shared,40,58,27,2025-02,Central office,0.4
+D13-0073,2025-02-06,Campus,11.0,39.0,3.0,N,36,44,Multan,23,21–24,Man,Diploma,Instructor-led,Shared,34,52,6,2025-02,North office,0.3
+D13-0202,2025-02-07,Online,8.0,69.0,3.0,C,52,58,Multan,21,21–24,Man,Bachelor degree,Self-paced,Shared,50,35,6,2025-02,Central office,0.4
+D13-0010,2025-02-08,Campus,14.0,43.0,2.0,C,48,43,Multan,27,25–29,Man,Higher secondary,Self-paced,Personal,57,48,29,2025-02,Central office,0.4
+D13-0038,2025-02-11,Online,,82.0,8.0,N,95,91,Kasur,19,18–20,Woman,Diploma,Peer-led,Personal,35,44,19,2025-02,North office,0.3
+D13-0212,2025-02-11,Online,4.0,28.0,4.0,C,30,33,Haripur,20,18–20,Man,Higher secondary,Instructor-led,Shared,42,62,9,2025-02,Central office,0.4
+D13-0209,2025-02-11,Campus,10.0,47.0,,C,45,44,Kasur,23,21–24,Man,Higher secondary,Self-paced,Personal,51,52,3,2025-02,Central office,0.4
+D13-0278,2025-02-13,Hybrid,16.0,72.0,3.0,S,73,75,Haripur,25,25–29,Man,Bachelor degree,Instructor-led,Shared,33,11,22,2025-02,South office,0.3
+D13-0234,2025-02-15,Campus,16.0,,2.0,C,69,61,Sialkot,25,25–29,Man,Bachelor degree,Self-paced,Personal,34,60,2,2025-02,Central office,0.4
+D13-0056,2025-02-16,Campus,14.0,59.0,6.0,C,56,50,Sialkot,24,21–24,Woman,Diploma,Peer-led,Personal,28,81,24,2025-02,Central office,0.4
+D13-0271,2025-02-18,Hybrid,15.0,49.0,8.0,N,64,50,Kasur,34,30–40,Woman,Postgraduate,Self-paced,Personal,46,12,20,2025-02,North office,0.3
+D13-0190,2025-02-20,Hybrid,13.0,61.0,1.0,C,67,65,Multan,26,25–29,Woman,Higher secondary,Instructor-led,Shared,40,43,12,2025-02,Central office,0.4
+D13-0222,2025-02-20,Hybrid,6.0,36.0,5.0,N,56,35,Kasur,19,18–20,Man,Higher secondary,Self-paced,Shared,47,42,32,2025-02,North office,0.3
+D13-0160,2025-02-21,Campus,11.0,45.0,2.0,C,46,43,Multan,30,30–40,Man,Bachelor degree,Instructor-led,Shared,41,8,15,2025-02,Central office,0.4
+D13-0030,2025-02-21,Online,2.0,24.0,0.0,S,42,27,Sialkot,23,21–24,Man,Postgraduate,Self-paced,Shared,10,64,31,2025-02,South office,0.3
+D13-0185,2025-02-21,Hybrid,10.0,55.0,0.0,S,60,41,Kasur,38,30–40,Woman,Bachelor degree,Instructor-led,Shared,47,59,12,2025-02,South office,0.3
+D13-0133,2025-02-21,Hybrid,8.0,65.0,7.0,S,59,60,Kasur,25,25–29,Woman,Diploma,Instructor-led,Shared,31,25,17,2025-02,South office,0.3
+D13-0132,2025-02-22,Online,13.0,76.0,4.0,N,74,79,Sialkot,26,25–29,Man,Bachelor degree,Instructor-led,Shared,46,28,31,2025-02,North office,0.3
+D13-0033,2025-02-23,Hybrid,14.0,59.0,2.0,N,70,64,Sialkot,32,30–40,Man,Higher secondary,Peer-led,Shared,74,65,34,2025-02,North office,0.3
+D13-0211,2025-02-25,Campus,7.0,39.0,2.0,N,52,42,Kasur,25,25–29,Nonbinary,Diploma,Peer-led,Personal,43,63,18,2025-02,North office,0.3
+D13-0143,2025-02-26,Campus,6.0,34.0,4.0,C,55,33,Haripur,24,21–24,Man,Diploma,Peer-led,Personal,19,35,33,2025-02,Central office,0.4
+D13-0081,2025-02-26,Online,10.0,68.0,1.0,S,64,66,Kasur,31,30–40,Man,Diploma,Peer-led,Shared,43,90,20,2025-02,South office,0.3
+D13-0075,2025-02-28,Online,10.0,50.0,7.0,C,44,39,Kasur,22,21–24,Man,Higher secondary,Peer-led,Personal,69,80,28,2025-02,Central office,0.4
+D13-0042,2025-03-02,Campus,0.0,24.0,7.0,C,10,22,Kasur,33,30–40,Man,Higher secondary,Peer-led,Shared,46,64,6,2025-03,Central office,0.4
+D13-0223,2025-03-05,Online,12.0,61.0,4.0,S,63,55,Haripur,29,25–29,Man,Postgraduate,Instructor-led,Personal,37,54,14,2025-03,South office,0.3
+D13-0012,2025-03-06,Online,,52.0,3.0,S,65,37,Kasur,23,21–24,Woman,Higher secondary,Self-paced,Shared,48,61,9,2025-03,South office,0.3
+D13-0229,2025-03-07,Online,4.0,23.0,8.0,C,27,30,Sialkot,31,30–40,Woman,Higher secondary,Instructor-led,Shared,1,82,29,2025-03,Central office,0.4
+D13-0247,2025-03-08,Campus,15.0,43.0,8.0,N,28,43,Multan,38,30–40,Nonbinary,Bachelor degree,Self-paced,Shared,55,57,2,2025-03,North office,0.3
+D13-0068,2025-03-08,Hybrid,11.0,55.0,2.0,N,51,57,Haripur,29,25–29,Man,Diploma,Self-paced,Personal,55,59,24,2025-03,North office,0.3
+D13-0128,2025-03-09,Online,10.0,53.0,1.0,N,59,51,Multan,33,30–40,Woman,Higher secondary,Instructor-led,Shared,41,83,30,2025-03,North office,0.3
+D13-0280,2025-03-10,Online,8.0,35.0,8.0,S,33,33,Multan,25,25–29,Woman,Diploma,Peer-led,Personal,47,31,12,2025-03,South office,0.3
+D13-0256,2025-03-12,Campus,17.0,47.0,2.0,S,62,54,Sialkot,21,21–24,Prefer not to say,Higher secondary,Instructor-led,Personal,45,63,5,2025-03,South office,0.3
+D13-0239,2025-03-13,Online,18.0,73.0,3.0,S,70,73,Haripur,23,21–24,Man,Diploma,Peer-led,Shared,47,7,33,2025-03,South office,0.3
+D13-0161,2025-03-14,Online,8.0,58.0,2.0,C,57,57,Kasur,22,21–24,Prefer not to say,Diploma,Instructor-led,Personal,45,88,24,2025-03,Central office,0.4
+D13-0018,2025-03-17,Online,13.0,63.0,4.0,N,63,62,Haripur,27,25–29,Man,Postgraduate,Self-paced,Shared,33,56,7,2025-03,North office,0.3
+D13-0131,2025-03-18,Hybrid,15.0,58.0,5.0,S,75,60,Multan,35,30–40,Woman,Higher secondary,Instructor-led,Shared,39,34,11,2025-03,South office,0.3
+D13-0156,2025-03-23,Hybrid,9.0,64.0,2.0,S,78,72,Kasur,23,21–24,Woman,Postgraduate,Peer-led,Shared,32,40,19,2025-03,South office,0.3
+D13-0171,2025-03-24,Online,12.0,48.0,3.0,C,34,44,Sialkot,23,21–24,Woman,Higher secondary,Peer-led,Personal,62,48,14,2025-03,Central office,0.4
+D13-0059,2025-03-25,Campus,12.0,48.0,2.0,S,49,48,Kasur,21,21–24,Woman,Bachelor degree,Instructor-led,Shared,49,63,16,2025-03,South office,0.3
+D13-0268,2025-03-27,Hybrid,8.0,49.0,6.0,S,55,47,Sialkot,20,18–20,Man,Higher secondary,Peer-led,Shared,20,70,10,2025-03,South office,0.3
+D13-0180,2025-03-28,Campus,12.0,48.0,3.0,C,61,53,Haripur,23,21–24,Man,Postgraduate,Instructor-led,Shared,52,34,4,2025-03,Central office,0.4
+D13-0134,2025-03-29,Hybrid,11.0,44.0,4.0,C,30,49,Multan,26,25–29,Prefer not to say,Postgraduate,Peer-led,Personal,85,58,28,2025-03,Central office,0.4
+D13-0175,2025-03-30,Campus,3.0,13.0,8.0,C,10,17,Kasur,24,21–24,Woman,Bachelor degree,Peer-led,Shared,31,53,13,2025-03,Central office,0.4
+D13-0082,2025-03-31,Hybrid,10.0,54.0,2.0,S,47,54,Sialkot,31,30–40,Man,Bachelor degree,Instructor-led,Personal,46,49,6,2025-03,South office,0.3
+D13-0035,2025-03-31,Online,6.0,38.0,4.0,C,33,56,Haripur,36,30–40,Woman,Postgraduate,Self-paced,Shared,1,49,22,2025-03,Central office,0.4
+D13-0186,2025-04-01,Online,20.0,100.0,3.0,C,100,98,Haripur,31,30–40,Man,Postgraduate,Peer-led,Personal,70,69,25,2025-04,Central office,0.4
+D13-0289,2025-04-03,Campus,4.0,30.0,5.0,S,19,23,Multan,22,21–24,Man,Higher secondary,Peer-led,Personal,50,34,13,2025-04,South office,0.3
+D13-0214,2025-04-05,Campus,9.0,44.0,8.0,S,49,51,Sialkot,19,18–20,Woman,Diploma,Instructor-led,Shared,26,21,4,2025-04,South office,0.3
+D13-0126,2025-04-07,Online,10.0,81.0,2.0,S,82,77,Kasur,23,21–24,Nonbinary,Diploma,Instructor-led,Shared,39,72,11,2025-04,South office,0.3
+D13-0118,2025-04-07,Online,4.0,53.0,4.0,N,62,48,Haripur,23,21–24,Man,Postgraduate,Peer-led,Personal,61,58,28,2025-04,North office,0.3
+D13-0228,2025-04-10,Campus,16.0,55.0,3.0,C,24,36,Multan,30,30–40,Woman,Higher secondary,Peer-led,Personal,62,28,17,2025-04,Central office,0.4
+D13-0154,2025-04-11,Hybrid,13.0,41.0,8.0,S,29,48,Haripur,26,25–29,Man,Diploma,Self-paced,Personal,42,45,9,2025-04,South office,0.3
+D13-0108,2025-04-12,Online,13.0,72.0,5.0,S,65,67,Sialkot,20,18–20,Woman,Diploma,Self-paced,Personal,41,53,23,2025-04,South office,0.3
+D13-0150,2025-04-13,Online,10.0,64.0,0.0,S,46,63,Multan,26,25–29,Man,Bachelor degree,Self-paced,Personal,36,51,16,2025-04,South office,0.3
+D13-0233,2025-04-13,Hybrid,7.0,,0.0,S,43,43,Haripur,36,30–40,Woman,Bachelor degree,Peer-led,Personal,31,51,8,2025-04,South office,0.3
+D13-0198,2025-04-17,Hybrid,7.0,47.0,6.0,S,34,47,Kasur,29,25–29,Woman,Higher secondary,Instructor-led,Shared,53,26,8,2025-04,South office,0.3
+D13-0013,2025-04-18,Hybrid,13.0,64.0,2.0,N,51,73,Kasur,27,25–29,Woman,Diploma,Instructor-led,Shared,35,40,18,2025-04,North office,0.3
+D13-0238,2025-04-19,Campus,12.0,59.0,6.0,N,60,53,Haripur,24,21–24,Man,Postgraduate,Self-paced,Shared,17,37,25,2025-04,North office,0.3
+D13-0241,2025-04-22,Hybrid,14.0,36.0,0.0,C,35,26,Sialkot,24,21–24,Woman,Bachelor degree,Peer-led,Shared,46,33,18,2025-04,Central office,0.4
+D13-0049,2025-04-24,Online,9.0,55.0,6.0,S,53,47,Haripur,29,25–29,Woman,Postgraduate,Peer-led,Shared,92,69,26,2025-04,South office,0.3
+D13-0261,2025-04-25,Campus,10.0,44.0,3.0,C,27,39,Multan,37,30–40,Woman,Postgraduate,Instructor-led,Shared,65,34,12,2025-04,Central office,0.4
+D13-0112,2025-04-25,Online,13.0,71.0,6.0,C,68,70,Kasur,24,21–24,Man,Diploma,Instructor-led,Personal,48,46,34,2025-04,Central office,0.4
+D13-0095,2025-04-27,Hybrid,5.0,40.0,8.0,S,32,43,Multan,28,25–29,Woman,Diploma,Self-paced,Shared,58,58,23,2025-04,South office,0.3
+D13-0250,2025-04-27,Campus,2.0,10.0,0.0,C,19,10,Kasur,35,30–40,Woman,Higher secondary,Instructor-led,Shared,48,32,7,2025-04,Central office,0.4
+D13-0046,2025-04-28,Campus,12.0,,0.0,N,32,38,Haripur,27,25–29,Woman,Higher secondary,Instructor-led,Personal,70,38,18,2025-04,North office,0.3
+D13-0169,2025-05-02,Hybrid,12.0,40.0,8.0,C,31,37,Sialkot,24,21–24,Woman,Higher secondary,Self-paced,Shared,73,31,25,2025-05,Central office,0.4
+D13-0076,2025-05-04,Campus,3.0,31.0,8.0,N,38,22,Multan,29,25–29,Man,Higher secondary,Peer-led,Personal,1,9,13,2025-05,North office,0.3
+D13-0201,2025-05-04,Hybrid,18.0,76.0,8.0,C,77,76,Multan,24,21–24,Man,Higher secondary,Peer-led,Personal,41,34,31,2025-05,Central office,0.4
+D13-0158,2025-05-07,Online,3.0,40.0,7.0,S,43,50,Haripur,28,25–29,Man,Postgraduate,Instructor-led,Personal,17,70,20,2025-05,South office,0.3
+D13-0137,2025-05-07,Campus,12.0,49.0,4.0,C,44,44,Sialkot,33,30–40,Woman,Higher secondary,Peer-led,Shared,77,73,16,2025-05,Central office,0.4
+D13-0098,2025-05-13,Campus,,44.0,5.0,C,37,53,Multan,20,18–20,Woman,Diploma,Peer-led,Personal,56,95,15,2025-05,Central office,0.4
+D13-0077,2025-05-14,Online,12.0,57.0,8.0,N,46,64,Haripur,22,21–24,Woman,Higher secondary,Self-paced,Personal,56,31,27,2025-05,North office,0.3
+D13-0288,2025-05-14,Online,8.0,64.0,1.0,N,69,57,Haripur,32,30–40,Man,Diploma,Peer-led,Shared,70,98,19,2025-05,North office,0.3
+D13-0187,2025-05-15,Online,13.0,74.0,6.0,C,56,64,Haripur,30,30–40,Woman,Higher secondary,Instructor-led,Shared,62,18,13,2025-05,Central office,0.4
+D13-0157,2025-05-15,Hybrid,15.0,55.0,7.0,C,42,53,Multan,33,30–40,Woman,Diploma,Peer-led,Personal,54,56,9,2025-05,Central office,0.4
+D13-0089,2025-05-15,Online,16.0,50.0,4.0,C,32,49,Multan,27,25–29,Woman,Bachelor degree,Instructor-led,Shared,57,86,12,2025-05,Central office,0.4
+D13-0221,2025-05-16,Online,16.0,100.0,1.0,C,88,98,Multan,28,25–29,Woman,Higher secondary,Self-paced,Shared,73,28,11,2025-05,Central office,0.4
+D13-0115,2025-05-16,Online,14.0,36.0,2.0,N,11,37,Haripur,24,21–24,Man,Postgraduate,Self-paced,Shared,29,77,19,2025-05,North office,0.3
+D13-0240,2025-05-20,Online,18.0,75.0,1.0,S,77,73,Sialkot,26,25–29,Man,Higher secondary,Peer-led,Personal,83,35,2,2025-05,South office,0.3
+D13-0204,2025-05-21,Online,10.0,72.0,7.0,N,70,82,Kasur,24,21–24,Woman,Higher secondary,Instructor-led,Shared,25,72,21,2025-05,North office,0.3
+D13-0051,2025-05-22,Campus,13.0,46.0,1.0,C,38,57,Haripur,25,25–29,Man,Postgraduate,Self-paced,Shared,18,43,25,2025-05,Central office,0.4
+D13-0117,2025-05-23,Online,8.0,65.0,5.0,C,60,66,Multan,27,25–29,Woman,Higher secondary,Peer-led,Personal,38,19,32,2025-05,Central office,0.4
+D13-0040,2025-05-25,Campus,17.0,51.0,5.0,S,46,36,Haripur,23,21–24,Woman,Bachelor degree,Self-paced,Personal,38,63,26,2025-05,South office,0.3
+D13-0184,2025-05-26,Online,7.0,47.0,4.0,N,25,48,Haripur,31,30–40,Man,Diploma,Instructor-led,Shared,30,49,8,2025-05,North office,0.3
+D13-0165,2025-05-27,Online,12.0,60.0,6.0,S,57,72,Haripur,23,21–24,Man,Postgraduate,Self-paced,Shared,34,43,25,2025-05,South office,0.3
+D13-0024,2025-05-28,Hybrid,12.0,45.0,6.0,C,27,43,Sialkot,36,30–40,Woman,Diploma,Instructor-led,Shared,36,21,2,2025-05,Central office,0.4
+D13-0111,2025-05-30,Hybrid,6.0,34.0,7.0,N,43,30,Kasur,24,21–24,Man,Higher secondary,Peer-led,Personal,46,89,3,2025-05,North office,0.3
+D13-0178,2025-05-30,Online,13.0,59.0,8.0,C,68,62,Multan,31,30–40,Man,Bachelor degree,Instructor-led,Shared,73,80,13,2025-05,Central office,0.4
+D13-0255,2025-05-31,Campus,16.0,50.0,6.0,C,57,40,Haripur,31,30–40,Man,Bachelor degree,Peer-led,Shared,45,58,18,2025-05,Central office,0.4
+D13-0151,2025-05-31,Online,3.0,46.0,4.0,N,48,55,Haripur,29,25–29,Woman,Higher secondary,Self-paced,Shared,30,33,23,2025-05,North office,0.3
+D13-0099,2025-06-01,Campus,11.0,36.0,4.0,C,50,26,Kasur,22,21–24,Woman,Bachelor degree,Instructor-led,Shared,43,76,6,2025-06,Central office,0.4
+D13-0260,2025-06-02,Online,9.0,65.0,5.0,N,71,71,Multan,23,21–24,Woman,Bachelor degree,Peer-led,Personal,33,13,15,2025-06,North office,0.3
+D13-0259,2025-06-02,Hybrid,1.0,32.0,5.0,S,39,25,Multan,27,25–29,Man,Higher secondary,Peer-led,Shared,28,68,29,2025-06,South office,0.3
+D13-0086,2025-06-03,Campus,3.0,28.0,3.0,C,28,25,Kasur,22,21–24,Woman,Diploma,Self-paced,Personal,1,26,29,2025-06,Central office,0.4
+D13-0218,2025-06-03,Campus,9.0,50.0,2.0,C,40,48,Multan,37,30–40,Man,Higher secondary,Instructor-led,Shared,60,55,18,2025-06,Central office,0.4
+D13-0106,2025-06-04,Campus,10.0,27.0,6.0,C,29,28,Kasur,26,25–29,Man,Bachelor degree,Self-paced,Personal,43,28,2,2025-06,Central office,0.4
+D13-0114,2025-06-06,Hybrid,13.0,65.0,4.0,C,72,56,Kasur,30,30–40,Woman,Higher secondary,Self-paced,Personal,65,61,15,2025-06,Central office,0.4
+D13-0177,2025-06-09,Campus,4.0,55.0,1.0,N,65,51,Haripur,24,21–24,Woman,Diploma,Self-paced,Shared,37,33,7,2025-06,North office,0.3
+D13-0027,2025-06-12,Campus,11.0,42.0,4.0,N,41,38,Sialkot,32,30–40,Man,Postgraduate,Peer-led,Personal,29,23,27,2025-06,North office,0.3
+D13-0025,2025-06-13,Campus,13.0,42.0,,N,45,58,Sialkot,25,25–29,Woman,Higher secondary,Self-paced,Shared,55,34,10,2025-06,North office,0.3
+D13-0174,2025-06-13,Online,4.0,48.0,4.0,C,66,39,Sialkot,34,30–40,Nonbinary,Higher secondary,Self-paced,Personal,19,42,12,2025-06,Central office,0.4
+D13-0207,2025-06-13,Campus,10.0,26.0,7.0,N,17,37,Haripur,22,21–24,Man,Bachelor degree,Self-paced,Shared,35,51,19,2025-06,North office,0.3
+D13-0067,2025-06-14,Hybrid,9.0,49.0,2.0,S,51,47,Haripur,29,25–29,Man,Postgraduate,Instructor-led,Shared,53,79,29,2025-06,South office,0.3
+D13-0055,2025-06-15,Hybrid,3.0,35.0,0.0,C,38,42,Haripur,27,25–29,Woman,Postgraduate,Peer-led,Personal,1,59,16,2025-06,Central office,0.4
+D13-0050,2025-06-15,Campus,6.0,34.0,1.0,C,34,38,Kasur,31,30–40,Man,Diploma,Peer-led,Shared,52,79,27,2025-06,Central office,0.4
+D13-0197,2025-06-15,Hybrid,8.0,44.0,8.0,N,65,23,Kasur,25,25–29,Man,Bachelor degree,Peer-led,Shared,29,85,2,2025-06,North office,0.3
+D13-0101,2025-06-16,Campus,13.0,45.0,6.0,N,38,50,Sialkot,35,30–40,Man,Bachelor degree,Instructor-led,Shared,69,41,12,2025-06,North office,0.3
+D13-0188,2025-06-17,Hybrid,13.0,58.0,4.0,S,44,65,Multan,23,21–24,Woman,Postgraduate,Peer-led,Shared,50,78,18,2025-06,South office,0.3
+D13-0215,2025-06-20,Hybrid,11.0,35.0,1.0,S,35,44,Sialkot,28,25–29,Man,Postgraduate,Instructor-led,Personal,73,49,6,2025-06,South office,0.3
+D13-0166,2025-06-20,Hybrid,15.0,52.0,4.0,C,63,65,Kasur,21,21–24,Man,Higher secondary,Peer-led,Personal,54,94,29,2025-06,Central office,0.4
+D13-0277,2025-06-21,Campus,16.0,53.0,4.0,N,61,46,Sialkot,26,25–29,Prefer not to say,Diploma,Peer-led,Personal,72,66,11,2025-06,North office,0.3
+D13-0226,2025-06-22,Campus,12.0,58.0,6.0,C,61,52,Kasur,33,30–40,Woman,Postgraduate,Peer-led,Shared,30,47,30,2025-06,Central office,0.4
+D13-0163,2025-06-22,Online,12.0,67.0,6.0,S,61,66,Haripur,29,25–29,Man,Higher secondary,Self-paced,Personal,33,25,10,2025-06,South office,0.3
+D13-0285,2025-06-22,Hybrid,16.0,62.0,6.0,C,66,76,Multan,19,18–20,Woman,Higher secondary,Peer-led,Personal,44,34,20,2025-06,Central office,0.4
+D13-0287,2025-06-23,Campus,10.0,48.0,7.0,S,56,45,Multan,25,25–29,Man,Postgraduate,Self-paced,Personal,41,66,22,2025-06,South office,0.3
+D13-0062,2025-06-24,Campus,16.0,57.0,5.0,N,55,57,Haripur,31,30–40,Man,Diploma,Self-paced,Shared,68,13,12,2025-06,North office,0.3
+D13-0017,2025-06-25,Online,18.0,80.0,8.0,N,92,79,Haripur,25,25–29,Woman,Higher secondary,Peer-led,Shared,50,79,32,2025-06,North office,0.3
+D13-0216,2025-06-26,Hybrid,11.0,63.0,0.0,C,64,77,Haripur,21,21–24,Man,Bachelor degree,Self-paced,Personal,56,53,29,2025-06,Central office,0.4
+D13-0196,2025-06-27,Online,4.0,45.0,5.0,C,48,63,Multan,21,21–24,Woman,Bachelor degree,Peer-led,Personal,26,37,30,2025-06,Central office,0.4
+D13-0179,2025-06-29,Online,11.0,48.0,4.0,N,47,45,Kasur,23,21–24,Man,Higher secondary,Self-paced,Shared,10,8,26,2025-06,North office,0.3
+D13-0070,2025-06-29,Campus,13.0,27.0,2.0,S,10,19,Sialkot,24,21–24,Man,Higher secondary,Self-paced,Shared,74,39,31,2025-06,South office,0.3
+D13-0039,2025-07-01,Campus,12.0,47.0,2.0,S,49,43,Kasur,35,30–40,Man,Bachelor degree,Instructor-led,Personal,3,42,15,2025-07,South office,0.3
+D13-0085,2025-07-07,Hybrid,13.0,54.0,5.0,N,46,51,Haripur,26,25–29,Woman,Diploma,Instructor-led,Personal,71,81,13,2025-07,North office,0.3
+D13-0122,2025-07-07,Online,15.0,69.0,3.0,N,53,69,Kasur,35,30–40,Woman,Diploma,Self-paced,Shared,43,27,18,2025-07,North office,0.3
+D13-0146,2025-07-09,Online,12.0,47.0,3.0,S,37,49,Multan,22,21–24,Woman,Bachelor degree,Peer-led,Shared,66,22,24,2025-07,South office,0.3
+D13-0116,2025-07-11,Online,7.0,42.0,5.0,S,46,34,Multan,24,21–24,Prefer not to say,Higher secondary,Self-paced,Shared,47,18,27,2025-07,South office,0.3
+D13-0078,2025-07-11,Campus,2.0,31.0,7.0,N,24,31,Kasur,23,21–24,Woman,Postgraduate,Peer-led,Personal,21,90,19,2025-07,North office,0.3
+D13-0224,2025-07-11,Hybrid,11.0,48.0,3.0,N,56,42,Sialkot,22,21–24,Man,Bachelor degree,Self-paced,Shared,21,39,22,2025-07,North office,0.3
+D13-0021,2025-07-12,Hybrid,5.0,43.0,1.0,N,54,43,Multan,30,30–40,Man,Postgraduate,Peer-led,Shared,35,16,24,2025-07,North office,0.3
+D13-0265,2025-07-13,Online,11.0,43.0,5.0,S,22,56,Multan,31,30–40,Man,Higher secondary,Peer-led,Shared,51,33,9,2025-07,South office,0.3
+D13-0034,2025-07-17,Campus,10.0,60.0,5.0,S,57,66,Multan,18,18–20,Woman,Higher secondary,Self-paced,Personal,42,69,25,2025-07,South office,0.3
+D13-0032,2025-07-18,Campus,9.0,23.0,,S,10,32,Multan,35,30–40,Woman,Higher secondary,Peer-led,Personal,18,46,27,2025-07,South office,0.3
+D13-0061,2025-07-20,Online,8.0,37.0,4.0,N,35,34,Haripur,29,25–29,Man,Diploma,Self-paced,Personal,32,67,22,2025-07,North office,0.3
+D13-0096,2025-07-21,Campus,20.0,53.0,2.0,C,31,61,Multan,28,25–29,Man,Diploma,Instructor-led,Shared,28,44,30,2025-07,Central office,0.4
+D13-0189,2025-07-22,Campus,6.0,,7.0,N,41,49,Multan,22,21–24,Woman,Bachelor degree,Peer-led,Shared,36,64,2,2025-07,North office,0.3
+D13-0192,2025-07-25,Campus,14.0,66.0,5.0,N,45,84,Multan,38,30–40,Man,Diploma,Instructor-led,Personal,57,43,14,2025-07,North office,0.3
+D13-0069,2025-07-26,Online,8.0,36.0,7.0,C,30,32,Sialkot,35,30–40,Woman,Higher secondary,Self-paced,Shared,41,10,29,2025-07,Central office,0.4
+D13-0011,2025-07-29,Campus,8.0,45.0,7.0,S,33,48,Kasur,35,30–40,Woman,Postgraduate,Peer-led,Shared,11,52,4,2025-07,South office,0.3
+D13-0060,2025-07-29,Online,12.0,40.0,4.0,S,45,43,Sialkot,24,21–24,Man,Postgraduate,Peer-led,Personal,71,56,20,2025-07,South office,0.3
+D13-0003,2025-07-31,Campus,11.0,62.0,1.0,C,61,63,Haripur,23,21–24,Man,Diploma,Peer-led,Shared,42,25,9,2025-07,Central office,0.4
+D13-0041,2025-08-01,Hybrid,19.0,75.0,1.0,S,76,74,Sialkot,24,21–24,Woman,Higher secondary,Instructor-led,Personal,49,80,28,2025-08,South office,0.3
+D13-0172,2025-08-01,Online,9.0,57.0,5.0,S,57,56,Multan,23,21–24,Man,Postgraduate,Peer-led,Personal,10,58,24,2025-08,South office,0.3
+D13-0015,2025-08-01,Hybrid,7.0,22.0,3.0,C,30,14,Multan,23,21–24,Woman,Bachelor degree,Peer-led,Shared,33,58,20,2025-08,Central office,0.4
+D13-0272,2025-08-03,Hybrid,10.0,41.0,5.0,C,46,45,Haripur,31,30–40,Woman,Bachelor degree,Instructor-led,Personal,48,49,22,2025-08,Central office,0.4
+D13-0173,2025-08-06,Campus,13.0,59.0,4.0,C,54,63,Haripur,24,21–24,Woman,Postgraduate,Instructor-led,Personal,41,21,14,2025-08,Central office,0.4
+D13-0023,2025-08-07,Campus,11.0,37.0,1.0,N,46,49,Multan,22,21–24,Man,Diploma,Self-paced,Personal,55,19,32,2025-08,North office,0.3
+D13-0195,2025-08-08,Hybrid,15.0,55.0,1.0,N,54,54,Kasur,32,30–40,Woman,Postgraduate,Peer-led,Personal,76,47,19,2025-08,North office,0.3
+D13-0145,2025-08-09,Online,16.0,69.0,3.0,S,61,76,Sialkot,25,25–29,Man,Postgraduate,Peer-led,Personal,69,31,15,2025-08,South office,0.3
+D13-0220,2025-08-11,Online,14.0,67.0,2.0,C,90,73,Kasur,24,21–24,Man,Bachelor degree,Instructor-led,Personal,95,30,6,2025-08,Central office,0.4
+D13-0242,2025-08-12,Online,17.0,54.0,4.0,S,65,60,Haripur,22,21–24,Man,Diploma,Self-paced,Personal,27,82,14,2025-08,South office,0.3
+D13-0029,2025-08-13,Campus,15.0,63.0,7.0,C,59,76,Sialkot,27,25–29,Man,Diploma,Peer-led,Shared,65,47,19,2025-08,Central office,0.4
+D13-0148,2025-08-14,Hybrid,4.0,32.0,0.0,C,18,46,Haripur,24,21–24,Woman,Bachelor degree,Instructor-led,Personal,2,36,21,2025-08,Central office,0.4
+D13-0283,2025-08-14,Online,6.0,35.0,6.0,S,37,31,Kasur,31,30–40,Man,Postgraduate,Peer-led,Personal,42,26,17,2025-08,South office,0.3
+D13-0008,2025-08-19,Hybrid,8.0,35.0,8.0,N,23,32,Multan,28,25–29,Man,Bachelor degree,Instructor-led,Shared,64,22,19,2025-08,North office,0.3
+D13-0083,2025-08-19,Online,12.0,41.0,8.0,S,42,47,Kasur,23,21–24,Woman,Higher secondary,Instructor-led,Shared,43,37,6,2025-08,South office,0.3
+D13-0257,2025-08-20,Online,10.0,75.0,2.0,C,87,67,Haripur,24,21–24,Man,Bachelor degree,Instructor-led,Personal,39,53,27,2025-08,Central office,0.4
+D13-0275,2025-08-21,Campus,17.0,79.0,0.0,N,92,73,Sialkot,24,21–24,Woman,Postgraduate,Peer-led,Shared,95,89,19,2025-08,North office,0.3
+D13-0273,2025-08-24,Hybrid,10.0,43.0,5.0,C,53,41,Haripur,34,30–40,Man,Bachelor degree,Instructor-led,Shared,44,62,6,2025-08,Central office,0.4
+D13-0002,2025-08-24,Online,3.0,50.0,2.0,S,38,46,Multan,35,30–40,Woman,Postgraduate,Self-paced,Shared,34,34,15,2025-08,South office,0.3
+D13-0245,2025-08-24,Online,4.0,30.0,1.0,C,21,41,Haripur,23,21–24,Woman,Diploma,Peer-led,Shared,7,63,5,2025-08,Central office,0.4
+D13-0125,2025-08-28,Hybrid,6.0,24.0,0.0,N,19,13,Haripur,27,25–29,Man,Higher secondary,Instructor-led,Personal,23,73,22,2025-08,North office,0.3
+D13-0087,2025-08-28,Hybrid,8.0,45.0,1.0,C,41,53,Multan,23,21–24,Woman,Bachelor degree,Peer-led,Shared,83,9,20,2025-08,Central office,0.4
+D13-0138,2025-08-30,Hybrid,14.0,48.0,7.0,S,49,44,Kasur,25,25–29,Man,Diploma,Instructor-led,Shared,52,67,5,2025-08,South office,0.3
+D13-0266,2025-08-31,Online,14.0,65.0,6.0,C,68,66,Multan,34,30–40,Man,Diploma,Instructor-led,Shared,59,72,10,2025-08,Central office,0.4
+D13-0136,2025-09-02,Campus,17.0,65.0,7.0,N,66,62,Sialkot,21,21–24,Man,Diploma,Self-paced,Personal,76,50,3,2025-09,North office,0.3
+D13-0153,2025-09-03,Campus,9.0,43.0,4.0,N,35,55,Multan,22,21–24,Man,Higher secondary,Self-paced,Shared,63,35,10,2025-09,North office,0.3
+D13-0147,2025-09-04,Online,2.0,42.0,6.0,C,51,45,Sialkot,37,30–40,Woman,Bachelor degree,Self-paced,Personal,23,33,26,2025-09,Central office,0.4
+D13-0071,2025-09-06,Hybrid,7.0,56.0,8.0,S,63,58,Haripur,29,25–29,Woman,Bachelor degree,Self-paced,Personal,21,64,14,2025-09,South office,0.3
+D13-0139,2025-09-06,Campus,3.0,21.0,5.0,C,22,21,Sialkot,19,18–20,Woman,Diploma,Instructor-led,Personal,27,9,26,2025-09,Central office,0.4
+D13-0176,2025-09-11,Campus,10.0,38.0,2.0,S,30,39,Sialkot,35,30–40,Nonbinary,Diploma,Self-paced,Shared,59,88,18,2025-09,South office,0.3
+D13-0057,2025-09-12,Online,10.0,40.0,1.0,N,36,39,Kasur,31,30–40,Man,Higher secondary,Self-paced,Personal,12,53,23,2025-09,North office,0.3
+D13-0236,2025-09-16,Hybrid,15.0,41.0,5.0,N,54,41,Sialkot,21,21–24,Woman,Diploma,Instructor-led,Personal,55,14,14,2025-09,North office,0.3
+D13-0121,2025-09-19,Online,14.0,86.0,8.0,C,74,80,Multan,26,25–29,Man,Diploma,Instructor-led,Personal,47,58,35,2025-09,Central office,0.4
+D13-0252,2025-09-20,Online,6.0,34.0,5.0,C,30,25,Sialkot,24,21–24,Man,Bachelor degree,Instructor-led,Shared,32,80,15,2025-09,Central office,0.4
+D13-0100,2025-09-21,Hybrid,16.0,71.0,3.0,C,84,67,Kasur,21,21–24,Woman,Diploma,Instructor-led,Personal,19,32,26,2025-09,Central office,0.4
+D13-0120,2025-09-23,Hybrid,16.0,73.0,6.0,C,67,81,Haripur,22,21–24,Woman,Higher secondary,Peer-led,Personal,59,47,20,2025-09,Central office,0.4
+D13-0063,2025-09-23,Hybrid,9.0,59.0,7.0,N,71,57,Haripur,30,30–40,Woman,Postgraduate,Peer-led,Shared,48,30,25,2025-09,North office,0.3
+D13-0065,2025-09-24,Hybrid,8.0,66.0,0.0,N,60,58,Haripur,24,21–24,Woman,Postgraduate,Peer-led,Personal,20,8,6,2025-09,North office,0.3
+D13-0208,2025-09-26,Hybrid,8.0,39.0,7.0,C,40,31,Sialkot,26,25–29,Man,Diploma,Self-paced,Personal,38,73,27,2025-09,Central office,0.4
+D13-0210,2025-09-26,Campus,12.0,46.0,6.0,N,39,55,Haripur,30,30–40,Woman,Bachelor degree,Peer-led,Shared,45,67,8,2025-09,North office,0.3
+D13-0113,2025-09-29,Hybrid,8.0,45.0,,C,50,46,Multan,25,25–29,Woman,Diploma,Instructor-led,Personal,56,41,22,2025-09,Central office,0.4
+D13-0130,2025-09-30,Online,14.0,59.0,3.0,S,55,49,Multan,25,25–29,Man,Higher secondary,Peer-led,Personal,89,64,17,2025-09,South office,0.3
+D13-0014,2025-10-01,Hybrid,6.0,37.0,3.0,S,44,36,Sialkot,32,30–40,Man,Bachelor degree,Instructor-led,Personal,28,76,15,2025-10,South office,0.3
+D13-0227,2025-10-01,Online,12.0,80.0,6.0,C,85,93,Kasur,20,18–20,Man,Higher secondary,Peer-led,Personal,35,71,18,2025-10,Central office,0.4
+D13-0254,2025-10-03,Campus,11.0,52.0,8.0,C,68,48,Kasur,30,30–40,Man,Postgraduate,Instructor-led,Personal,83,17,14,2025-10,Central office,0.4
+D13-0009,2025-10-05,Hybrid,12.0,42.0,3.0,S,41,32,Kasur,29,25–29,Man,Bachelor degree,Self-paced,Personal,36,38,17,2025-10,South office,0.3
+D13-0263,2025-10-05,Campus,19.0,60.0,3.0,C,65,58,Multan,36,30–40,Man,Bachelor degree,Peer-led,Personal,51,58,27,2025-10,Central office,0.4
+D13-0164,2025-10-05,Hybrid,14.0,48.0,6.0,N,47,41,Sialkot,28,25–29,Prefer not to say,Postgraduate,Instructor-led,Shared,30,76,25,2025-10,North office,0.3
+D13-0119,2025-10-06,Online,8.0,67.0,5.0,S,69,68,Haripur,27,25–29,Man,Bachelor degree,Self-paced,Personal,19,45,3,2025-10,South office,0.3
+D13-0225,2025-10-10,Campus,,31.0,2.0,N,35,32,Sialkot,24,21–24,Woman,Bachelor degree,Instructor-led,Personal,34,62,12,2025-10,North office,0.3
+D13-0084,2025-10-11,Campus,13.0,53.0,4.0,N,69,50,Kasur,22,21–24,Nonbinary,Diploma,Self-paced,Personal,35,40,15,2025-10,North office,0.3
+D13-0191,2025-10-12,Campus,7.0,52.0,2.0,S,57,59,Haripur,36,30–40,Man,Bachelor degree,Peer-led,Personal,62,44,25,2025-10,South office,0.3
+D13-0267,2025-10-13,Hybrid,,26.0,3.0,S,20,33,Haripur,23,21–24,Man,Bachelor degree,Peer-led,Shared,1,23,8,2025-10,South office,0.3
+D13-0109,2025-10-15,Online,7.0,53.0,5.0,C,51,58,Sialkot,33,30–40,Woman,Diploma,Instructor-led,Shared,63,22,6,2025-10,Central office,0.4
+D13-0167,2025-10-15,Hybrid,3.0,12.0,2.0,C,11,16,Kasur,28,25–29,Man,Higher secondary,Instructor-led,Shared,56,44,31,2025-10,Central office,0.4
+D13-0091,2025-10-15,Hybrid,12.0,61.0,7.0,C,66,67,Kasur,31,30–40,Man,Higher secondary,Self-paced,Shared,20,68,7,2025-10,Central office,0.4
+D13-0074,2025-10-15,Online,20.0,84.0,8.0,N,95,80,Sialkot,25,25–29,Man,Bachelor degree,Peer-led,Personal,65,34,24,2025-10,North office,0.3
+D13-0123,2025-10-18,Online,13.0,71.0,7.0,S,69,56,Haripur,38,30–40,Woman,Postgraduate,Instructor-led,Personal,79,41,17,2025-10,South office,0.3
+D13-0246,2025-10-18,Campus,11.0,46.0,6.0,S,57,40,Multan,32,30–40,Woman,Bachelor degree,Instructor-led,Personal,48,25,16,2025-10,South office,0.3
+D13-0200,2025-10-19,Hybrid,13.0,43.0,7.0,C,40,19,Kasur,29,25–29,Prefer not to say,Higher secondary,Peer-led,Shared,75,46,10,2025-10,Central office,0.4
+D13-0232,2025-10-20,Campus,13.0,44.0,1.0,S,44,31,Haripur,28,25–29,Man,Postgraduate,Peer-led,Shared,75,84,21,2025-10,South office,0.3
+D13-0028,2025-10-21,Hybrid,10.0,60.0,6.0,S,59,56,Sialkot,28,25–29,Man,Diploma,Peer-led,Shared,41,14,17,2025-10,South office,0.3
+D13-0282,2025-10-24,Campus,4.0,22.0,1.0,N,20,17,Sialkot,20,18–20,Man,Diploma,Self-paced,Personal,29,34,16,2025-10,North office,0.3
+D13-0135,2025-10-24,Hybrid,15.0,52.0,4.0,N,52,59,Kasur,19,18–20,Woman,Higher secondary,Instructor-led,Personal,53,33,32,2025-10,North office,0.3
+D13-0022,2025-10-29,Online,13.0,68.0,4.0,N,66,67,Haripur,22,21–24,Woman,Bachelor degree,Instructor-led,Personal,62,44,14,2025-10,North office,0.3
+D13-0004,2025-10-29,Online,7.0,46.0,7.0,N,39,41,Sialkot,24,21–24,Man,Diploma,Peer-led,Personal,29,85,8,2025-10,North office,0.3
+D13-0044,2025-10-30,Hybrid,10.0,41.0,6.0,C,51,38,Kasur,24,21–24,Man,Postgraduate,Self-paced,Shared,50,62,10,2025-10,Central office,0.4
+D13-0152,2025-10-30,Campus,12.0,59.0,8.0,C,57,60,Sialkot,30,30–40,Woman,Diploma,Self-paced,Shared,56,72,16,2025-10,Central office,0.4
+D13-0168,2025-10-31,Hybrid,12.0,46.0,0.0,S,47,36,Multan,21,21–24,Woman,Diploma,Instructor-led,Personal,51,76,11,2025-10,South office,0.3
+D13-0183,2025-11-01,Campus,5.0,21.0,5.0,N,24,19,Multan,32,30–40,Woman,Bachelor degree,Self-paced,Shared,56,44,25,2025-11,North office,0.3
+D13-0159,2025-11-03,Campus,17.0,60.0,3.0,C,68,50,Sialkot,27,25–29,Woman,Bachelor degree,Instructor-led,Shared,62,77,28,2025-11,Central office,0.4
+D13-0016,2025-11-04,Hybrid,15.0,68.0,4.0,S,73,73,Sialkot,24,21–24,Man,Diploma,Peer-led,Personal,85,57,7,2025-11,South office,0.3
+D13-0142,2025-11-08,Campus,5.0,31.0,2.0,C,21,30,Multan,22,21–24,Woman,Higher secondary,Self-paced,Personal,37,82,11,2025-11,Central office,0.4
+D13-0110,2025-11-10,Online,8.0,31.0,2.0,S,34,34,Kasur,26,25–29,Man,Diploma,Instructor-led,Personal,31,69,24,2025-11,South office,0.3
+D13-0026,2025-11-13,Online,10.0,70.0,4.0,C,65,65,Sialkot,28,25–29,Woman,Postgraduate,Instructor-led,Personal,33,79,19,2025-11,Central office,0.4
+D13-0072,2025-11-14,Online,10.0,59.0,2.0,N,57,60,Sialkot,30,30–40,Man,Postgraduate,Peer-led,Shared,1,69,29,2025-11,North office,0.3
+D13-0007,2025-11-15,Hybrid,11.0,31.0,6.0,N,24,31,Haripur,28,25–29,Man,Postgraduate,Self-paced,Personal,61,59,19,2025-11,North office,0.3
+D13-0258,2025-11-15,Online,1.0,40.0,3.0,S,40,38,Kasur,27,25–29,Woman,Bachelor degree,Self-paced,Personal,42,53,15,2025-11,South office,0.3
+D13-0124,2025-11-15,Hybrid,19.0,46.0,7.0,C,53,43,Haripur,22,21–24,Prefer not to say,Higher secondary,Instructor-led,Personal,64,68,8,2025-11,Central office,0.4
+D13-0281,2025-11-17,Campus,13.0,36.0,1.0,C,42,28,Haripur,24,21–24,Man,Higher secondary,Instructor-led,Shared,91,36,30,2025-11,Central office,0.4
+D13-0253,2025-11-18,Hybrid,4.0,23.0,2.0,N,36,18,Haripur,18,18–20,Woman,Diploma,Self-paced,Shared,45,55,21,2025-11,North office,0.3
+D13-0031,2025-11-18,Online,5.0,60.0,3.0,N,69,68,Haripur,20,18–20,Man,Diploma,Self-paced,Personal,28,60,25,2025-11,North office,0.3
+D13-0088,2025-11-18,Hybrid,14.0,67.0,4.0,C,72,60,Sialkot,29,25–29,Man,Diploma,Peer-led,Shared,62,78,4,2025-11,Central office,0.4
+D13-0213,2025-11-19,Online,18.0,82.0,3.0,C,80,84,Kasur,27,25–29,Woman,Diploma,Self-paced,Shared,57,55,25,2025-11,Central office,0.4
+D13-0102,2025-11-19,Campus,,60.0,3.0,C,63,56,Multan,25,25–29,Man,Diploma,Self-paced,Shared,44,75,25,2025-11,Central office,0.4
+D13-0006,2025-11-21,Campus,11.0,58.0,8.0,S,61,68,Multan,32,30–40,Woman,Higher secondary,Peer-led,Personal,29,14,12,2025-11,South office,0.3
+D13-0248,2025-11-21,Campus,6.0,39.0,0.0,C,20,51,Kasur,24,21–24,Man,Higher secondary,Peer-led,Shared,39,38,11,2025-11,Central office,0.4
+D13-0231,2025-11-22,Campus,16.0,43.0,4.0,C,59,50,Haripur,22,21–24,Woman,Higher secondary,Peer-led,Shared,71,36,11,2025-11,Central office,0.4
+D13-0104,2025-11-23,Online,4.0,42.0,8.0,C,56,51,Haripur,22,21–24,Man,Diploma,Peer-led,Personal,1,53,25,2025-11,Central office,0.4
+D13-0194,2025-11-25,Campus,13.0,52.0,7.0,C,63,57,Kasur,32,30–40,Woman,Postgraduate,Self-paced,Shared,34,13,30,2025-11,Central office,0.4
+D13-0206,2025-11-29,Hybrid,6.0,61.0,5.0,N,61,67,Haripur,29,25–29,Woman,Higher secondary,Self-paced,Shared,35,49,26,2025-11,North office,0.3
+D13-0264,2025-12-01,Hybrid,12.0,38.0,0.0,N,47,51,Kasur,26,25–29,Woman,Bachelor degree,Instructor-led,Shared,19,24,21,2025-12,North office,0.3
+D13-0094,2025-12-01,Online,10.0,57.0,0.0,N,70,62,Multan,34,30–40,Woman,Diploma,Instructor-led,Shared,46,31,13,2025-12,North office,0.3
+D13-0093,2025-12-02,Hybrid,6.0,21.0,4.0,C,11,25,Haripur,19,18–20,Woman,Diploma,Instructor-led,Shared,10,61,31,2025-12,Central office,0.4
+D13-0097,2025-12-02,Campus,8.0,41.0,0.0,N,40,51,Haripur,28,25–29,Woman,Bachelor degree,Peer-led,Shared,19,37,24,2025-12,North office,0.3
+D13-0047,2025-12-03,Campus,7.0,47.0,5.0,N,45,43,Haripur,30,30–40,Woman,Bachelor degree,Instructor-led,Shared,45,30,26,2025-12,North office,0.3
+D13-0237,2025-12-04,Online,9.0,,8.0,S,59,41,Kasur,23,21–24,Man,Higher secondary,Self-paced,Personal,22,34,24,2025-12,South office,0.3
+D13-0048,2025-12-04,Campus,2.0,19.0,3.0,N,23,18,Haripur,30,30–40,Woman,Bachelor degree,Self-paced,Shared,19,17,9,2025-12,North office,0.3
+D13-0066,2025-12-05,Online,13.0,73.0,2.0,N,74,72,Haripur,29,25–29,Man,Bachelor degree,Instructor-led,Shared,41,78,7,2025-12,North office,0.3
+D13-0090,2025-12-05,Online,12.0,64.0,6.0,C,67,72,Multan,26,25–29,Man,Postgraduate,Peer-led,Personal,17,89,20,2025-12,Central office,0.4
+D13-0155,2025-12-06,Campus,4.0,44.0,4.0,S,43,32,Haripur,19,18–20,Man,Diploma,Peer-led,Personal,52,76,27,2025-12,South office,0.3
+D13-0045,2025-12-10,Online,7.0,46.0,5.0,C,71,50,Sialkot,27,25–29,Woman,Higher secondary,Self-paced,Shared,61,52,24,2025-12,Central office,0.4
+D13-0103,2025-12-11,Online,11.0,39.0,8.0,S,31,40,Kasur,30,30–40,Woman,Higher secondary,Instructor-led,Shared,34,66,20,2025-12,South office,0.3
+D13-0262,2025-12-13,Hybrid,9.0,55.0,2.0,N,56,59,Multan,26,25–29,Man,Postgraduate,Instructor-led,Personal,15,78,9,2025-12,North office,0.3
+D13-0020,2025-12-14,Hybrid,14.0,75.0,1.0,C,86,85,Kasur,33,30–40,Woman,Postgraduate,Instructor-led,Personal,95,50,22,2025-12,Central office,0.4
+D13-0058,2025-12-14,Hybrid,11.0,59.0,2.0,N,45,53,Multan,24,21–24,Woman,Bachelor degree,Self-paced,Shared,59,76,16,2025-12,North office,0.3
+D13-0053,2025-12-16,Hybrid,9.0,41.0,7.0,N,43,52,Sialkot,19,18–20,Man,Higher secondary,Self-paced,Shared,53,86,20,2025-12,North office,0.3
+D13-0043,2025-12-17,Online,19.0,75.0,5.0,C,72,80,Haripur,23,21–24,Man,Higher secondary,Self-paced,Shared,62,41,18,2025-12,Central office,0.4
+D13-0079,2025-12-17,Campus,9.0,26.0,8.0,C,23,33,Sialkot,38,30–40,Woman,Bachelor degree,Instructor-led,Personal,37,81,10,2025-12,Central office,0.4
+D13-0129,2025-12-18,Campus,4.0,40.0,4.0,S,39,40,Haripur,31,30–40,Woman,Postgraduate,Self-paced,Shared,13,68,15,2025-12,South office,0.3
+D13-0149,2025-12-20,Campus,7.0,42.0,3.0,C,46,47,Multan,27,25–29,Man,Bachelor degree,Instructor-led,Shared,12,26,16,2025-12,Central office,0.4
+D13-0107,2025-12-21,Hybrid,8.0,46.0,4.0,N,69,45,Kasur,27,25–29,Woman,Higher secondary,Peer-led,Personal,49,60,6,2025-12,North office,0.3
+D13-0140,2025-12-21,Online,14.0,55.0,0.0,C,62,62,Multan,36,30–40,Prefer not to say,Postgraduate,Self-paced,Personal,26,28,12,2025-12,Central office,0.4
+D13-0127,2025-12-23,Hybrid,17.0,65.0,7.0,C,75,56,Multan,31,30–40,Man,Bachelor degree,Peer-led,Shared,52,62,20,2025-12,Central office,0.4
+D13-0249,2025-12-23,Online,12.0,61.0,0.0,C,52,67,Haripur,34,30–40,Man,Postgraduate,Peer-led,Personal,95,81,24,2025-12,Central office,0.4
+D13-0270,2025-12-23,Campus,3.0,19.0,7.0,S,23,19,Haripur,20,18–20,Woman,Higher secondary,Instructor-led,Personal,63,76,29,2025-12,South office,0.3
+D13-0141,2025-12-23,Hybrid,13.0,37.0,1.0,N,24,38,Haripur,20,18–20,Man,Higher secondary,Self-paced,Shared,51,31,8,2025-12,North office,0.3
+D13-0276,2025-12-25,Online,15.0,68.0,0.0,S,78,81,Sialkot,22,21–24,Woman,Bachelor degree,Instructor-led,Personal,41,91,23,2025-12,South office,0.3
+D13-0080,2025-12-26,Online,6.0,56.0,5.0,C,48,57,Sialkot,32,30–40,Woman,Higher secondary,Instructor-led,Shared,33,72,13,2025-12,Central office,0.4
+D13-0182,2025-12-27,Online,10.0,32.0,4.0,N,42,23,Haripur,31,30–40,Man,Higher secondary,Peer-led,Shared,50,85,26,2025-12,North office,0.3
+D13-0181,2025-12-27,Hybrid,12.0,61.0,8.0,N,62,66,Haripur,27,25–29,Man,Bachelor degree,Self-paced,Personal,1,59,32,2025-12,North office,0.3
+D13-0170,2025-12-27,Campus,10.0,30.0,6.0,N,33,30,Kasur,20,18–20,Prefer not to say,Higher secondary,Instructor-led,Shared,28,15,24,2025-12,North office,0.3
+D13-0036,2025-12-28,Online,18.0,69.0,8.0,C,72,57,Haripur,36,30–40,Man,Bachelor degree,Self-paced,Shared,33,69,22,2025-12,Central office,0.4
+D13-0105,2025-12-30,Campus,5.0,41.0,8.0,C,51,32,Sialkot,25,25–29,Man,Higher secondary,Self-paced,Shared,1,36,16,2025-12,Central office,0.4
